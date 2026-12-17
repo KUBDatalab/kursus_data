@@ -1,4 +1,6 @@
 event_id;tilm_type;last_name;booking_id;registration_type;first_name;barcode;phone;email;registered_date;attendance;qid;question;answer
+4414236;registrants;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA
+4414236;waitlist;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA
 4414234;registrants;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA
 4414234;waitlist;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA
 4565858;registrants;NA;5341640;in-person;TRUE;NA;NA;14ff4c8e540e86791c72ac42b32a4d5c;2026-07-02T13:58:42+02:00;-;15967;Faculty;Faculty of Health and Medical Sciences (UCPH)
